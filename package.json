@@ -1,0 +1,32 @@
+{
+  "name": "tcac-platform",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@12.6.0",
+  "scripts": {
+    "dev": "pnpm --parallel dev",
+    "build": "pnpm --recursive build",
+    "lint": "eslint \"**/*.{ts,tsx}\"",
+    "lint:fix": "eslint \"**/*.{ts,tsx}\" --fix",
+    "format": "prettier --write \"**/*.{ts,tsx,json,md,yml,yaml}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,json,md,yml,yaml}\"",
+    "typecheck": "pnpm --recursive typecheck",
+    "test": "pnpm --recursive test",
+    "api:dev": "pnpm --filter @caseflow/api dev",
+    "api:build": "pnpm --filter @caseflow/api build",
+    "worker:dev": "pnpm --filter @caseflow/worker dev",
+    "worker:build": "pnpm --filter @caseflow/worker build",
+    "agent:dev": "pnpm --filter @caseflow/agent dev",
+    "agent:build": "pnpm --filter @caseflow/agent build",
+    "web:dev": "pnpm --filter web dev",
+    "web:build": "pnpm --filter web build"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^22.20.4",
+    "eslint": "^10.10.0",
+    "prettier": "^3.5.3",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.69.0"
+  }
+}
